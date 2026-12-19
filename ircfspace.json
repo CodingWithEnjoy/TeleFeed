@@ -8,23 +8,11 @@
   "posts": [
     {
       "id": 0,
-      "message": "اولین تلاش‌ها برای بستن MASQUE-H2 رو شاهد هستیم، که برخی SNIها از جمله مقدار پیشفرض \u003ccode\u003ewww.cloudflare.com\u003c/code\u003e بسته شده، اما در حال حاضر سایر SNIهای وایت‌لیست مانند \u003ccode\u003echatgpt.com\u003c/code\u003e بدون مشکل کار می‌کنن.\u003cbr/\u003eاین محدودیت دسترسی فقط بر روی IPv4 اعمال شده و MASQUE-H2 روی IPv6 بدون مشکل متصل میشه.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/C2A9.png\u0026#39;)\"\u003e\u003cb\u003e©\u003c/b\u003e\u003c/i\u003e patt_channel_x\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://ircf.space/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴡᴇʙꜱɪᴛᴇ\u003c/a\u003e • \u003ca href=\"https://t.me/persianvpnhub\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴠᴘɴʜᴜʙ\u003c/a\u003e • \u003ca href=\"https://t.me/PersianGithubMirror\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eɢɪᴛʜᴜʙᴍɪʀʀᴏʀ\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/ircfspace\" target=\"_blank\"\u003e@ircfspace\u003c/a\u003e",
-      "date": "2026-12-07T10:23:13Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 32600,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "IRCF | اینترنت آزاد برای همه"
-    },
-    {
-      "id": 0,
       "message": "سریع برین یه پروژه الکی با اسم \u0026#34;پنجره من\u0026#34; توی گیت‌هاب بسازین؛ آخه معاون فضای مجازی \u003ca href=\"https://t.me/ircfspace/2747\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eگفته\u003c/a\u003e میخواد ویندوز رو کنار بزاره، احتمالا یه پروژه شروع کنن به اسم پنجره من! حداقل خودمون بسازیمش بهتره \u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9881.png\u0026#39;)\"\u003e\u003cb\u003e😁\u003c/b\u003e\u003c/i\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/C2A9.png\u0026#39;)\"\u003e\u003cb\u003e©\u003c/b\u003e\u003c/i\u003e Linuxor\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://ircf.space/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴡᴇʙꜱɪᴛᴇ\u003c/a\u003e • \u003ca href=\"https://t.me/persianvpnhub\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴠᴘɴʜᴜʙ\u003c/a\u003e • \u003ca href=\"https://t.me/PersianGithubMirror\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eɢɪᴛʜᴜʙᴍɪʀʀᴏʀ\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/ircfspace\" target=\"_blank\"\u003e@ircfspace\u003c/a\u003e",
       "date": "2026-12-07T10:25:24Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 37000,
+      "views": 37100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -42,7 +30,7 @@
       "date": "2026-12-10T19:40:35Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 32100,
+      "views": 32400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -60,7 +48,7 @@
       "date": "2026-12-12T19:16:35Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27200,
+      "views": 27500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -68,7 +56,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/YlIc7m8YPwyGyb-mw9WKQos6uYjcYCZolNzvF9zevOY-fHfxBViRT2nEszkn23muAQSweLM8u7KO7SY89e4xD73P8gYhQL_oftGuc18R2SZmUQS8bwn88oQOnnTvf64SSfu_pV2Vzxq6XEscNxy35SBnrHMxH5vaz5J-2XjSz7MNy6GRyOm90FUw48-42jzH3l70EL0ZKStjmUab0FlA3DEWfzFJ-AjaEioCJWf_r2nOdCdRkKml1whj_6XaLZuFbN-1mdeMf-bJ8ktpPe-Qy_RZUXJxdu6HW3Qk4vDk5If2QpVwV7Df4Q3aN-k615-HbBLXDuqZhvSiERyui547aw.jpg"
+          "url": "https://cdn1.telesco.pe/file/l4XrDOAYAXwoY4r0k_YCiS1NC_QcqqvihfyBErwWn4Z6gvkP7smSsO7CjUT1qs0Dc0cdoPnG7f0GgQ8CxEsJ6yaq3s_h2XRjYzXHndzieQllwqCMQ3I7tfEGxW7bti57pCj656s4XyvTlmgqNTJimEd3IvB6ZNCmgTyHfnnWo21DOBS2YTlHaY_cwdkaA-bLPqT9bxxT9X0-HLc0sFZt3alr-nHXYRhYWpVSaFn3azdrZ5NtZksJh5ydoGwNx8neqNxoLAPTlHzg8FN3UO4LE8tT0zV748qcyvu6oBGG4MFo1X-lu4ZHjk5IoUOWdBYG06P6VQeHuCGBKCYJUSHJKg.jpg"
         }
       ]
     },
@@ -78,7 +66,7 @@
       "date": "2026-12-12T19:45:41Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 27900,
+      "views": 28200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -86,7 +74,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/Uri-Zf46TUsqepwCLpvbSeSF8pCrxRiVPC7Vb0A41nMtbtClMR1UhDwlj4aBWGV53jrBILtg9MPn0S732tNsx5fIc-mc-2581fPzl4r7HFSgFJOW-PGLc16M8fxSxnNhTgrKz4BhrP-IAi1Ph80rAyQrk-ZKNosTHZ6Y9YAD6lhlqRnBQwDFG2CxuTJSM-n_-RxmqZzfaGa7E-6VYOA_22D6zdb3XmGJKGIgTJiAB4st6ZH48u_RySzogrD6HhWV2qIyk6GH7jw1x2r2ZUl0m8faK9jTvfsv3hWKBtTT4u1EiLLf6hKxKqxY4MqjaHdXc40YG-j89La_QQJY-J2ILA.jpg"
+          "url": "https://cdn1.telesco.pe/file/axkCRhkStZ_HBrVGF2yo0G5XRlVxzln8yZSeZp-dr-Cw5nLXHLSBAq-mNa76jXbiyHHCUGqLZYeF4Hv6Gi_Tod_SxeVamu7d3VSCor6A0EOJwVhi3FxwACi75WY86OuSgLQxljjUeV8AHsziGm8K4Qgl18G40948Ewxikc_F7CRajFOVTbdrOguMuz62OYD5yun_1ZUtJL43j1wZB2B7D8AlVt8q9LfoPWAe2JTQxVFtHcvg27E1e2yypWbGk7GVU1500n447lC3d7psKSD3Rof6qsrba9vwKfXEzbWIgDhIS3-RzIWjeo8a0nhMkjp5v3plrumFe4f3xUsqe76jsA.jpg"
         }
       ]
     },
@@ -96,7 +84,7 @@
       "date": "2026-12-16T05:11:14Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 18800,
+      "views": 19100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -114,7 +102,7 @@
       "date": "2026-12-17T11:49:15Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 14600,
+      "views": 14900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -122,7 +110,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/Khk8cBBRUQzw27zsQ_oAFBZJGJ3pKO_eFZfKn0EwrEsrulBdFf1ys17Y9-_46nYWCUNF6IoN7Ce1j-qyrmVgJb7UHgTwe-wHgUuTpRsKpvDH2S46I_1qLDNTeij8oBzs2O-Iv6IXDCvBfvebERlmti1jYf-qLXxdmTGQypJHfGUfg_DeBlb1FAYhuA9ci38zgmrbVyi1guupgHE8amD7Tt2cXqvITKnHXG7J2Cg_QmdrroJ70zq4hZ5VleDMk8C_nXTm1Cm8Q325MkNgTG_KIgm76WLSi6UaB6ST-b1qSc-ONLlNYlWt3XY3tBHiG5ctGXFfj2hOuWKLYhR_h9HQFA.jpg"
+          "url": "https://cdn1.telesco.pe/file/iO24h-Gdsl3p-AQVkGe8s8JBqgvf12P0FBsG4I0iPp2TTlSeNdwRR_ysQnEJDo0Nnv1WAFzK5lM63jp7BLummyQ8vD7nc14PzCy4Jgch_Ju9A56rRoX2WNirjA8Q377jlKaxP5Cg28jXngzCvssRzJLcrHhxCXJmwagreJszR2HDfMkF4JQP6CQ6NxikO-Fs713Sec0wd6td44UfXgLi-5LZuokUWlKWPBfE2a647p1XpNFidvYESSFFdQe6gI99m4BeT_jJToS-aovbV5fWrBXFrPPYtu2_XCMtDtNdIPhyMQDin-rlkm-rkdV4IJSuDU-QL9ci3GzsIkvmn9Ks_w.jpg"
         }
       ]
     },
@@ -132,7 +120,7 @@
       "date": "2026-12-17T11:56:49Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 14200,
+      "views": 14500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -150,7 +138,7 @@
       "date": "2026-12-17T12:09:11Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 15400,
+      "views": 15700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -168,7 +156,7 @@
       "date": "2026-12-17T12:18:04Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 14000,
+      "views": 14200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -186,7 +174,7 @@
       "date": "2026-12-17T12:26:15Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 15600,
+      "views": 16000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -204,7 +192,7 @@
       "date": "2026-12-18T13:19:48Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 15600,
+      "views": 16100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -216,7 +204,7 @@
       "date": "2026-12-18T13:31:39Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 11900,
+      "views": 12400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -234,7 +222,7 @@
       "date": "2026-12-18T13:38:40Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 11400,
+      "views": 12100,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -252,7 +240,7 @@
       "date": "2026-12-18T13:41:45Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 17900,
+      "views": 19000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -264,7 +252,7 @@
       "date": "2026-12-18T13:52:06Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 11800,
+      "views": 12500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -282,7 +270,7 @@
       "date": "2026-12-18T14:02:00Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 15900,
+      "views": 17200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -300,7 +288,7 @@
       "date": "2026-12-18T14:12:03Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 12700,
+      "views": 14000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -308,7 +296,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/EPAJKhd5kRL8DnuzF93NnL8AVU4OlLftUJY5we9MLrjfl-tAFLBAPk9aPSdKG9IZ3c7YQ0PndZyxRJ2-MS_Jj4fO0HenVW-7NERZwCzeCpVslTI_cC60UPhM9WzT8WqeZci7afufrdXfo1kIhnK6VfHE3h6elswK0WY7cu5_8F3AJjmc31pOrwEIe-3o5ocXeNmQ2IiSAr_LK65xiB3iJ4LMr-IHPRN6e_x_HF2YOnr-ySqPTAxoZ4elezXWevIlrQnEL3Ifmyndwp7vpI5WND96pr7oCvw4iMzwoRTJd3dAriS4Oze2GcSIJTg7GeAM6PQBd21kq9s8_EYgJRfypw.jpg"
+          "url": "https://cdn1.telesco.pe/file/FklyXqdt3KvSUOjKmmX-7YkOTMxkVyTWQ-SGJYucZNDHtNBxATw7M_pmyqGgXrrgncuadcZihAhCPSyRR-BCLjkwzoDjgevTNatBuF8qy4Z6dkYxLa5uCt8eF9tryJMgVpeVYqXjOpPbWT4eZELeJM3FrvxNDOBn07CuaQpdbgyjA9IaY1eVasC0sbY6r-GCEiNqeito2F54qSFINpBVkz4KHd8pNlc8Ht0Js93a-uvFmad74o5EctBcySWOTrthV2ppf_U-R54Hr1xaVj-gK52AB-yASgAmSlM8HVG1-tRPNBXkMqwF9QwDpKJOqyXqiI786MgPs328eujisBE_Kw.jpg"
         }
       ]
     },
@@ -318,7 +306,7 @@
       "date": "2026-12-19T06:17:43Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 7910,
+      "views": 10600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -336,7 +324,7 @@
       "date": "2026-12-19T06:27:21Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 7400,
+      "views": 10400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -347,7 +335,19 @@
           "url": "https://cdn1.telesco.pe/file/GWsjp4QmreWz1t1iDUx64GkZ52-da-KGr-7pPD8UpOPnua4qQdXYx0Bo4AokRKKI_IJmLfOGdOsFK-OwJOpBVSIyZmIqPaEtG-SaJ3-BS03TY7ZDTnQOkG0nXVDXXG6Y8bliZWWY99u9qD1ryYV7BD_WefD33o77EC7nO5S6fMand2r6ome_NZz85yWMaHGr4thI1zKtjijiEj63EYa6_-7rRTiU62rAaAVkjxHFyIA7ulWUteTQlh0PFuCtEMnjwEz2iG7QvPeSR4AcC2fOfr1X0fxo5TSVL6cVzwa_JnLTVSB9IchlSs536Ho_UhccKDFVV8UGsRlOzJL17w4Xfw.jpg"
         }
       ]
+    },
+    {
+      "id": 0,
+      "message": "شرکت‌های ارتباطات زیرساخت میگن پول نداریم باطری برای تامین برق دکل‌های مخابراتی بخریم وقتی برق میره، ولی لاکردارا پول دارن بروزترین سیستم‌های فیلترینگ رو از چین بخرن برای قطع ارتباط.\u003cbr/\u003eخاک تو سرتون کنن\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/C2A9.png\u0026#39;)\"\u003e\u003cb\u003e©\u003c/b\u003e\u003c/i\u003e korosh78526\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://ircf.space/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴡᴇʙꜱɪᴛᴇ\u003c/a\u003e • \u003ca href=\"https://t.me/persianvpnhub\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴠᴘɴʜᴜʙ\u003c/a\u003e • \u003ca href=\"https://t.me/PersianGithubMirror\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eɢɪᴛʜᴜʙᴍɪʀʀᴏʀ\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/ircfspace\" target=\"_blank\"\u003e@ircfspace\u003c/a\u003e",
+      "date": "2026-12-19T16:29:30Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 6010,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "IRCF | اینترنت آزاد برای همه"
     }
   ],
-  "last_updated": 1797688303
+  "last_updated": 1797703622
 }
