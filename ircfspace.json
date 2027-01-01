@@ -8,95 +8,11 @@
   "posts": [
     {
       "id": 0,
-      "message": "تو اختلالامون یه کم اینترنت پیدا شد!\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://ircf.space/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴡᴇʙꜱɪᴛᴇ\u003c/a\u003e • \u003ca href=\"https://t.me/persianvpnhub\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴠᴘɴʜᴜʙ\u003c/a\u003e • \u003ca href=\"https://t.me/PersianGithubMirror\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eɢɪᴛʜᴜʙᴍɪʀʀᴏʀ\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/ircfspace\" target=\"_blank\"\u003e@ircfspace\u003c/a\u003e",
-      "date": "2026-12-19T06:17:43Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 19500,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "IRCF | اینترنت آزاد برای همه",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/kS9WDNlX7FHcE4KP0fUxHAHlNmFgk5Gi7p07DqPs0U9jkkeAW1P_htJdUXqcehp4BPEe8CEsxfmvyw6d60GioRQAPWN_4RkHv_3CigKMhxricCk3czvLdycjiUsMiPZAbBv96aYCr7K6o-JDGcThcHVCnm9VCsXIxGECGSM2BeBjiz0e3dE7tySsUskDbBanaBz8hzB3BphP09S3Truo28t1bvMZpeRBvAeF46_bO5sEjxyzADVQH1w_bm_G-MWTSpQxXExuCDphwRfnyYor80e3n3qxSdY9whWBQXeIV2afI8m7XZfoenab3ALvJnsn9vSnlVKh31s6a_5-fKe8nA.jpg"
-        }
-      ]
-    },
-    {
-      "id": 0,
-      "message": "ابزار متن‌باز و رایگان FilterNet برای بررسی وضعیت اینترنت و شناسایی اختلال‌ها و فیلترینگ منتشر شده و روی ویندوز، لینوکس، مک و اندروید (Termux) قابل اجراست.\u003cbr/\u003eبا این ابزار می‌تونین وضعیت DNS، پکت‌لاس و DPI رو بررسی کنین و گزارش HTML از نتایج تست‌ها بگیرین. همچنین امکان ساخت کانفیگ در ۱۱ پروتکل مختلف مثل VLESS، Trojan، Hysteria2، TUIC و WireGuard، به همراه QR کد و ابزارهای بهینه‌سازی سرور VPS رو داره.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9189.png\u0026#39;)\"\u003e\u003cb\u003e👉\u003c/b\u003e\u003c/i\u003e \u003ca href=\"http://github.com/v7lthronyx1/filternet/tags\" target=\"_blank\" rel=\"noopener\"\u003egithub.com/v7lthronyx1/filternet/tags\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://ircf.space/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴡᴇʙꜱɪᴛᴇ\u003c/a\u003e • \u003ca href=\"https://t.me/persianvpnhub\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴠᴘɴʜᴜʙ\u003c/a\u003e • \u003ca href=\"https://t.me/PersianGithubMirror\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eɢɪᴛʜᴜʙᴍɪʀʀᴏʀ\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/ircfspace\" target=\"_blank\"\u003e@ircfspace\u003c/a\u003e",
-      "date": "2026-12-19T06:27:21Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 21700,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "IRCF | اینترنت آزاد برای همه",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/TFF8-Oc1ewv7O2r05cgY530pjH6wNpC9YzG9DcAABH_EjMOr7p2X6XJZV2J3FEcyciiuiuQ_DVrv_2AARK8WFGSdH8bXDIuY0ZMlGvNpoS_qrkP5WLZQPwM9Az4Dk5WyTTeCbvWmhtd_P10olsGIiEHdd3vaqJs_Wz2IqczFceVW0zBIK928Db8Hr5F7ZLkCuRdGHK54S-rcb-chhS1sxKP0i8BDCNqoqc2RuqbNLFWgpfFMLP9ZW72hZH8kv5_J6wiUitbGkIuhHGHN80fg4QTU63y5wwj3kcJR8mfP3h3S1nDOuFMfwnJU-thxILEZx_Va5o1xGDPo5oWkrnm_jQ.jpg"
-        }
-      ]
-    },
-    {
-      "id": 0,
-      "message": "شرکت‌های ارتباطات زیرساخت میگن پول نداریم باطری برای تامین برق دکل‌های مخابراتی بخریم وقتی برق میره، ولی لاکردارا پول دارن بروزترین سیستم‌های فیلترینگ رو از چین بخرن برای قطع ارتباط.\u003cbr/\u003eخاک تو سرتون کنن\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/C2A9.png\u0026#39;)\"\u003e\u003cb\u003e©\u003c/b\u003e\u003c/i\u003e korosh78526\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://ircf.space/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴡᴇʙꜱɪᴛᴇ\u003c/a\u003e • \u003ca href=\"https://t.me/persianvpnhub\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴠᴘɴʜᴜʙ\u003c/a\u003e • \u003ca href=\"https://t.me/PersianGithubMirror\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eɢɪᴛʜᴜʙᴍɪʀʀᴏʀ\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/ircfspace\" target=\"_blank\"\u003e@ircfspace\u003c/a\u003e",
-      "date": "2026-12-19T16:29:30Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23400,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "IRCF | اینترنت آزاد برای همه"
-    },
-    {
-      "id": 0,
-      "message": "پژوهشگرای دانشگاه ماساچوست ابزار جدیدی به اسم CircumVolve توسعه دادن که با کمک هوش مصنوعی می‌تونه روش‌های دور زدن فیلترینگ و سانسور اینترنت رو بصورت خودکار پیدا کنه. این ابزار ترافیک شبکه و روش‌های مسدودسازی توسط حکومت‌ها و دولت‌هارو بررسی می‌کنه و دنبال راه‌هایی برای عبور از محدودیت‌ها می‌گرده.\u003cbr/\u003eاین سیستم در آزمایش روی شبکه‌های چین، ایران، پاکستان و قزاقستان تونسته ۴۷ روش مختلف برای دور زدن سانسور پیدا کنه، که ۲۷ موردش قبلاً مستند نشده بودن.\u003cbr/\u003eالبته سرکم‌والو فعلاً یک فیلترشکن آماده برای استفاده عمومی نیست و بیشتر ابزاری تحقیقاتی برای کشف روش‌های جدید مقابله با سانسوره. یکی از اهداف آینده پروژه هم اینه که با همکاری توسعه‌دهنده‌های VPN، این روش‌ها سریع‌تر وارد ابزارهای دور زدن فیلترینگ بشن.\u003cbr/\u003eنکته جالب اینه که، در بین نویسندگان این پژوهش و اعضای تیم دانشگاهی، ظاهراً یک یا چند نفر ایرانی‌تبار هم حضور دارن.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://ircf.space/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴡᴇʙꜱɪᴛᴇ\u003c/a\u003e • \u003ca href=\"https://t.me/persianvpnhub\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴠᴘɴʜᴜʙ\u003c/a\u003e • \u003ca href=\"https://t.me/PersianGithubMirror\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eɢɪᴛʜᴜʙᴍɪʀʀᴏʀ\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/ircfspace\" target=\"_blank\"\u003e@ircfspace\u003c/a\u003e",
-      "date": "2026-12-20T06:08:24Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 21800,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "IRCF | اینترنت آزاد برای همه",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/WBfgoYc8h64z7uMG9A0Xy9XbgxkNkevNJyquY6TFUdzzoVw9RF1d9-QRXcbnZVNeDKdCnCZfsMDSXPVJqxtF5uRoT-bfxdbAJGoX4A59y5bcAUEwQmEeB-wgstsCf4zk36SOg2xS13ycqsQBV3ibhoiqlI21aROqEGYXYEY52PPAyfsVYImXBmyyvoPSEKhtwVbLmvJHqNs2RdE3LoyCeNVCgJJMWR7HmCfzrlu1NfhZ_YQsjCDr6Hp_BKibLusY1BdZ_J3pRIgf7gR4uST1B80XGwBLGvL_SuztzW4PkJksZfPxYXszdiUv7aQ0aKPYnrvknjOkTydgoBu5TgEF7Q.jpg"
-        }
-      ]
-    },
-    {
-      "id": 0,
-      "message": "پروژه Global Optical Backbone یه شبیه‌ساز تعاملی و سه‌بعدیه که نقشه‌ای از ۷۱۴ کابل فیبر نوری زیردریایی و زمینی در سراسر دنیا رو به نمایش میذاره. باهاش می‌تونین کره زمین رو بچرخونین، مسیر کابل‌ها رو بررسی کنین و حتی بصورت مجازی بعضی کابل‌هارو قطع کنین، تا ببینین ترافیک اینترنت چطور تغییر مسیر میده و تأخیر اتصال چقدر تغییر می‌کنه.\u003cbr/\u003eسناریوهای مختلفی مثل قطعی کابل‌های دریای سرخ و مسیرهای ترانس‌آتلانتیک برای شبیه‌سازی در نظر گرفته شده و در کل یه ابزار جالب برای اینه که بهتر بفهمیم زیرساخت اینترنت جهانی چطور کار می‌کنه و قطعی کابل‌های زیردریایی چه تأثیری روی ارتباطات دنیا میذارن.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9189.png\u0026#39;)\"\u003e\u003cb\u003e👉\u003c/b\u003e\u003c/i\u003e \u003ca href=\"http://gob.uixninja.com/\" target=\"_blank\" rel=\"noopener\"\u003egob.uixninja.com\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://ircf.space/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴡᴇʙꜱɪᴛᴇ\u003c/a\u003e • \u003ca href=\"https://t.me/persianvpnhub\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴠᴘɴʜᴜʙ\u003c/a\u003e • \u003ca href=\"https://t.me/PersianGithubMirror\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eɢɪᴛʜᴜʙᴍɪʀʀᴏʀ\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/ircfspace\" target=\"_blank\"\u003e@ircfspace\u003c/a\u003e",
-      "date": "2026-12-20T06:14:45Z",
-      "edited": false,
-      "edit_date": "0001-01-01T00:00:00Z",
-      "views": 20000,
-      "forwards": 0,
-      "replies": 0,
-      "sender_id": 0,
-      "sender_name": "IRCF | اینترنت آزاد برای همه",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/CRqnXVLI-rYF77HiaJH1fYPoI6bLmVmTG_-gHfTMlsynO2Hc9v_LffjJiDrAS_GAMXIxO0A5W-TaTBYadrCBGebq7QtrCv72kQFX6hn0wvn1X6AYpcw9oOXTx9Amog84p6iiUHpCWAbNS11YsWACb491V75N7Ri0c6ldxTRHxryzLmHRQlzZ6PfIkpXQXHR8pGfhTg-nnXgm1akmWvJgOnBy2tc136usnc7asmJAere2yan3IvJjCaV6Hqa4uNU1COHo0QwjfyuK4qIg7594cif46bGve94VjZVwUgI0trflWKfzDbidcR-xbIU0hCcENlRUkOaa6epQnH1_KH4eSg.jpg"
-        }
-      ]
-    },
-    {
-      "id": 0,
       "message": "اخیراً ویدئویی از صحبت‌های پاول دورف درباره فیلترینگ تلگرام در ایران و شکست پیامرسان‌های حکومتی منتشر شده، که در واقع بخشی از گفت‌وگو با لکس فریدمن در قسمت ۴۸۲ پادکستیه که ۸ مهر پارسال منتشر شده بود. دورف توی این مصاحبه میگه حکومت ایران با سرمایه‌گذاری روی چند پیام‌رسان داخلی سعی کرد جای تلگرام رو بگیره، اما مردم همچنان تلگرام رو ترجیح دادن و با استفاده از VPN بهش وصل شدن.\u003cbr/\u003eدورف چند ماه بعد، در ۵ اسفند هم توی کانال تلگرامش دوباره درباره ایران و روسیه صحبت کرد و گفت حکومت ایران با ممنوع کردن تلگرام و تلاش برای سوق دادن مردم به سمت پیامرسان‌های تحت نظارت خودش، در نهایت باعث گسترش استفاده از VPN شده. همچنین ادعا کرد حدود ۵۰ میلیون نفر در ایران همچنان از تلگرام استفاده می‌کنن.\u003cbr/\u003e\u003cbr/\u003eالبته اصل ماجرا همچنان پابرجاست؛ حکومت‌های سرکوبگر هنوز تلاش می‌کنن با محدود کردن پلتفرم‌های آزاد، مردم رو به سمت ابزارهای ارتباطی تحت کنترل خودشون بکشونن.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://ircf.space/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴡᴇʙꜱɪᴛᴇ\u003c/a\u003e • \u003ca href=\"https://t.me/persianvpnhub\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴠᴘɴʜᴜʙ\u003c/a\u003e • \u003ca href=\"https://t.me/PersianGithubMirror\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eɢɪᴛʜᴜʙᴍɪʀʀᴏʀ\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/ircfspace\" target=\"_blank\"\u003e@ircfspace\u003c/a\u003e",
       "date": "2026-12-20T13:57:56Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 20800,
+      "views": 21600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -108,7 +24,7 @@
       "date": "2026-12-20T15:01:24Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 21800,
+      "views": 22600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -116,7 +32,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/NtVLoyLIbYpE47M4ZVj0YctTcFQ_aC9WC5cEx9dJZAs6LeJnL-Wj4ms1iB3vW1KG5L2IIICnRiezWwmqtDycQIzMcPKTkeKknMJRUL4BOxKBU3r9z_mQpQYVbdFT0B2rjGmJ9-hIfLUEa0_sVblhqsn9J97b5ODyO09ppqA2cnci6mpPWHRILvAvTmlXxxo9OE2j3VBAWMAUCeWlMcPZWzLd18C2kAauNnlgpyTRDHmnTLF1ewQT_xmu6W_Iupp75Evu02c0NxlY7NEde_YJq4rqglRu8CiQyKOE4F2TLMXHOeu3gpbHQBpcE16VxmntodNoxi9Rh1O0OZkwny2vRA.jpg"
+          "url": "https://cdn1.telesco.pe/file/UFG9MXENQ7WUvUJ2TYJI4B7N4YVzNjoxJCcD93zcQtodd0H-YHDjFRuMLmCFaT6JrWzowDd17UiFGBY-d2h9qhf590tloeJD9P4a1U0sTVJjND3g94IZcoSCJ78mg2A37fCluiK7QRobtby4fwTDEvNGq-_Gg-ft9Q6wBTH4X5H3IBCoHxMkRHfvMNuIiKeMJW2Wgml5tVkksA2llE9TWjX3vukZ2AmxB7WKuMAxq48j6u56Z6O0OTiqAwv0dODZoLnrmOo0_LQaXrpxJ2-f9mwyPipmNc0T_rbL7M1slHRpF8lA4X3cwH215U-VDJ4sdinpgg-IN6PW-HpWlWsz9A.jpg"
         }
       ]
     },
@@ -126,7 +42,7 @@
       "date": "2026-12-20T15:12:54Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24400,
+      "views": 26800,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -134,7 +50,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/j3nJGZn1mb1Otgv2XB6tZ6oBFzvxLPx--cS4vrq3rnFD4YypXlTDMaIowAsKo7Mw81X8oy2DsHRBJFHtYOih7pLvnrbp2SuEaxM_EbQwkNYyCHQZusj7CphBxf2MXHTkXP4v4D06RjLW5pfwWeWEnRZKYd74IOr5-kxthLR0htvy3CNusiFxlgcd11c8JTEm_2IPBJvc6Zjn4D-PjsnBVrPPbtTDItC7zWwuETAiPAHa2r8cDevtnkMnNKR92W6GI2mAKHhpEsFkINxcbd8Xo_Ha_qfAkGAFlrpII_x5YxkmJTMjvQ-_Bwau7CKOZtPk7kvdKM2QDN-ktVRG2DVztA.jpg"
+          "url": "https://cdn1.telesco.pe/file/qFb86RX4c0otrwJfvzKhcE42GSt8t8IGvqrHjlQUJ6ZAuMHQ7NrCB28dtQuqr2lv84XpdUx50ev7R-ld092jhHEJjqZuAKv2gjua8ERwZXcAvQLZRNEPtjz6xmc_YLNVzCBs8DPT7urFRzhRaNZu9V7hgiOyqya09OvTjqDYezWKnANWeoZdEoc9BKxZLyEvXNYFcnVxjb91SrR-q51n0aIO4qTrMAD42HaAP-9lu7jxoZMoxD_lqnC702Ni2hTCsAxYioT7YIB7jTTi0IULPwE1FK6ox3DUgZN959KtjQ9U4ZWJ9S0bFdUr5XabIDNM0UDFgo08_ivBioWK1S7y6w.jpg"
         }
       ]
     },
@@ -144,7 +60,7 @@
       "date": "2026-12-21T11:54:06Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 22700,
+      "views": 25600,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -156,7 +72,7 @@
       "date": "2026-12-21T12:03:28Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 22100,
+      "views": 23300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -168,7 +84,7 @@
       "date": "2026-12-21T12:24:33Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24200,
+      "views": 26000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -186,7 +102,7 @@
       "date": "2026-12-25T11:04:06Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 17100,
+      "views": 18900,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -204,7 +120,7 @@
       "date": "2026-12-25T11:09:34Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 16100,
+      "views": 17400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -222,7 +138,7 @@
       "date": "2026-12-25T11:17:59Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 16800,
+      "views": 18500,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -240,7 +156,7 @@
       "date": "2026-12-25T11:27:41Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 19400,
+      "views": 20700,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -258,7 +174,7 @@
       "date": "2026-12-27T07:04:03Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 20400,
+      "views": 22300,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -276,7 +192,7 @@
       "date": "2026-12-27T07:10:27Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 24600,
+      "views": 27000,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -294,7 +210,7 @@
       "date": "2026-12-28T05:13:33Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 23700,
+      "views": 28200,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -312,7 +228,7 @@
       "date": "2026-12-30T19:01:38Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 17000,
+      "views": 21400,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
@@ -320,7 +236,7 @@
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/R6GdY3K1H0xRICB4ptDL2u-uHM2iFzJkg_lVJhYzvpP8F_iM1AxmqdUEeUhMMzTd2z12vtAv-Ojkvj0CdJAP_YNR15EQu34TK1FcwIJ_VLWBq43olhZrjG0aU5CIRvoCikhQ_K4jKLERZM8k96tO8AOFSp-G72l6t4gSAanS3nNQoL0pnJyvEyNgZQZ_4k11aBuh3XlVQShrLq0l0csvPxK3z2ULXF6HhETay4hS_fC04JXDg9yiV4Jwqi5wNPh__LWxZfvmPyaFUjnTeC8cic8gJc703BAiiTBoeOX8QUd-HQ057iBiql8_qrs9OGwoSmecgBoqGa5GDz1gcVt5NA.jpg"
+          "url": "https://cdn1.telesco.pe/file/IWt4vE7r56XtwFjHzpDqprKnsehGwt-KtAvyT065camg1zq0BYuS-6EO96JSxuiW9P7hZlKIDL0Pw9S7csJ3E9zhO8iB-vRwrkPmwQ6itIg2SkloRZAtPgWrxqlO3EocQA4z1iEnn_kReFXHkEYXUnW5-1j05F5Y9gF9kBkgOLawz_DRX1WLtH3pe1yFE_RNxEclHN1YErMspy4nX-7TOB40MVH7cMafLwjTbq6Yr_5ea8UDl1roZOojJkfJp81-fNaVpQqQ1RSYo3x5bMzO1R3PNPSCZ0KI_sWl5jMpy7di4E5Ub8li1wZ_GZL_r57eJk4S-9sKAeajTknrwK0x1g.jpg"
         }
       ]
     },
@@ -330,12 +246,72 @@
       "date": "2026-12-30T19:06:39Z",
       "edited": false,
       "edit_date": "0001-01-01T00:00:00Z",
-      "views": 19000,
+      "views": 23600,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "IRCF | اینترنت آزاد برای همه"
+    },
+    {
+      "id": 0,
+      "message": "گزارش‌های دریافتی حاکی از کاهش محسوس کیفیت اینترنت کاربران و تشدید اختلال در دیتاسنترها است. به نظر می‌رسد محدودیت‌ها به‌گونه‌ای اعمال شده‌اند که اتصال تانل‌ها و پروتکل‌های VPN و دسترسی به اینترنت بین‌الملل با مشکل مواجه شود.\u003cbr/\u003eبسیاری از کانفیگ‌های مستقیم و تانل به‌طور کامل از دسترس خارج شده‌اند. همچنین پروتکل‌هایی مانند ریورس تانل نیز با اختلال جدی مواجه شده و در مواردی کاملا از کار افتاده‌اند.\u003cbr/\u003eهمزمان گزارش‌هایی از ملی شدن دسترسی برخی سرورهای داخلی و قطع ارتباط آنها با اینترنت بین‌الملل رسیده است.\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/C2A9.png\u0026#39;)\"\u003e\u003cb\u003e©\u003c/b\u003e\u003c/i\u003e IRRadar\u003cbr/\u003e\u003cbr/\u003eدر برخی گروه‌ها و خبرگزاری‌ها، اخباری مبنی بر رفع مشکلات و اختلالات اخیر اینترنت منتشر می‌شود.\u003cbr/\u003eبا این حال، تا این لحظه هیچ‌گونه تغییری در وضعیت موجود مشاهده نشده و قطعی‌ها و اختلالات اینترنت همچنان با همان شدت و چه بسا  شدیدتر ادامه دارند.\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/C2A9.png\u0026#39;)\"\u003e\u003cb\u003e©\u003c/b\u003e\u003c/i\u003e irnetmonitor\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://ircf.space/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴡᴇʙꜱɪᴛᴇ\u003c/a\u003e • \u003ca href=\"https://t.me/persianvpnhub\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴠᴘɴʜᴜʙ\u003c/a\u003e • \u003ca href=\"https://t.me/PersianGithubMirror\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eɢɪᴛʜᴜʙᴍɪʀʀᴏʀ\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/ircfspace\" target=\"_blank\"\u003e@ircfspace\u003c/a\u003e",
+      "date": "2027-01-01T17:46:08Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 11500,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "IRCF | اینترنت آزاد برای همه"
+    },
+    {
+      "id": 0,
+      "message": "\u003cblockquote\u003eوزیر قطع‌ارتباطات: تا زمانی که ارتقای کیفیت اینترنت تضمین نشود، خبری از افزایش تعرفه نیست.\u003c/blockquote\u003e\u003cbr/\u003e\u003cbr/\u003eبه نظر می‌رسه اپراتورها و جریان‌های تصمیم‌گیر در شورای عالی فضای مجازی، در واکنش به موضع‌گیری وزیر پست و تلگراف، به‌جای پاسخ‌گویی، با تشدید محدودیت‌ها دارن عملاً بهش نشون می‌دن که کاره‌ای نیست! نتیجه این زورآزمایی هم مثل همیشه مستقیماً سر کاربرها خراب می‌شه؛ از اختلال VPNها تا محدودیت UDP.\u003cbr/\u003eآقای هاشمی، اگر اپراتورها و شورای عالی فضای مجازی با چند ساعت تشدید فیلترینگ می‌تونن موضع شما رو بی‌اثر کنن و شما هم قدرت مقابله ندارید، دقیقاً چه کاره‌اید؟ مردم قرار نیست تاوان جنگ قدرت شما و بقیه مجموعه‌ها رو بدن. وزیری که نمی‌تونه از حقوق اولیه کاربرانش دفاع کنه، بهتره استعفا بده؛ چون ادامه این وضعیت، فقط هزینه و محدودیت بیشتر برای مردمه!\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/C2A9.png\u0026#39;)\"\u003e\u003cb\u003e©\u003c/b\u003e\u003c/i\u003e iSegar0\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://ircf.space/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴡᴇʙꜱɪᴛᴇ\u003c/a\u003e • \u003ca href=\"https://t.me/persianvpnhub\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴠᴘɴʜᴜʙ\u003c/a\u003e • \u003ca href=\"https://t.me/PersianGithubMirror\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eɢɪᴛʜᴜʙᴍɪʀʀᴏʀ\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/ircfspace\" target=\"_blank\"\u003e@ircfspace\u003c/a\u003e",
+      "date": "2027-01-01T17:48:27Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 11900,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "IRCF | اینترنت آزاد برای همه"
+    },
+    {
+      "id": 0,
+      "message": "اینترنت نسبت به‌ دیشب ضعیف‌تره، ولی نسبت به فردا عالیه\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/C2A9.png\u0026#39;)\"\u003e\u003cb\u003e©\u003c/b\u003e\u003c/i\u003e kkiiaannaa23\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://ircf.space/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴡᴇʙꜱɪᴛᴇ\u003c/a\u003e • \u003ca href=\"https://t.me/persianvpnhub\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴠᴘɴʜᴜʙ\u003c/a\u003e • \u003ca href=\"https://t.me/PersianGithubMirror\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eɢɪᴛʜᴜʙᴍɪʀʀᴏʀ\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/ircfspace\" target=\"_blank\"\u003e@ircfspace\u003c/a\u003e",
+      "date": "2027-01-01T18:09:02Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 10500,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "IRCF | اینترنت آزاد برای همه"
+    },
+    {
+      "id": 0,
+      "message": "بعد از رسوایی اخیر آنتروپیک و افشای جمع‌آوری اطلاعات کاربران کلاد، OpenAI هم با یک دردسر جدی در زمینه حریم خصوصی روبرو شده!\u003cbr/\u003eطبق گزارش محققان امنیتی شرکت Mooth، اپلیکیشن دسکتاپ ChatGPT در macOS باگی داشته که باعث میشده حتی با وجود گزینه‌های حریم خصوصی، کدهای خصوصی و فایل‌های پروژه کاربران به سرورهای OpenAI ارسال بشه. جالب اینکه فقط کافیه داخل پوشه یک پروژه Git پیام ساده‌ای مثل hi بفرستین تا برنامه بدون اینکه ازش بخواین فایلی رو بخونه، تغییرات ثبت‌نشده و فایل‌های جدید پروژه، از جمله اطلاعات حساس و کلیدهای دسترسی رو آپلود کنه.\u003cbr/\u003e\u003cbr/\u003eاین مشکل از ژوئن ۲۰۲۶ وجود داشته و حساب‌های Free، Plus و Pro رو تحت تأثیر قرار داده. OpenAI میگه موضوع یک باگ در مسیر جداگانه جمع‌آوری داده‌ها بوده، نه جمع‌آوری عمدی اطلاعات؛ قابلیتی که حالا غیرفعال شده و شرکت اعلام کرده اطلاعات دریافت‌شده برای آموزش مدل استفاده نشده و در حال حذف اونهاست.\u003cbr/\u003e\u003cbr/\u003eانتقاد اصلی اینه که چطور ممکنه تنظیمات حریم خصوصی در یک بخش برنامه رعایت بشه، اما بخش دیگه بدون توجه به همون تنظیمات، اطلاعات خصوصی کاربر رو ارسال کنه؟ ضمن اینکه هنوز مشخص نیست دقیقاً چه اطلاعاتی از کاربران ارسال شده و چه مدت روی سرورهای OpenAI باقی مونده!\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://ircf.space/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴡᴇʙꜱɪᴛᴇ\u003c/a\u003e • \u003ca href=\"https://t.me/persianvpnhub\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴠᴘɴʜᴜʙ\u003c/a\u003e • \u003ca href=\"https://t.me/PersianGithubMirror\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eɢɪᴛʜᴜʙᴍɪʀʀᴏʀ\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/ircfspace\" target=\"_blank\"\u003e@ircfspace\u003c/a\u003e",
+      "date": "2027-01-01T18:34:42Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 7940,
+      "forwards": 0,
+      "replies": 0,
+      "sender_id": 0,
+      "sender_name": "IRCF | اینترنت آزاد برای همه"
+    },
+    {
+      "id": 0,
+      "message": "تفاوت فیلترینگ با اینترنت ملی رو خیلیا جدی نمی‌گیرن.\u003cbr/\u003eفیلترینگ تو لایه‌های بالاست، هنوز یه راهی هست که با تانل و تغییر پروتکل رد بشی. ولی وقتی از لایه ۲ و ۳ مسیر رو می‌بندن، کلاً سیم رو کشیدن؛ دیگه اینجا بحث بلد بودن و کانفیگ خوب درمیون نیست.\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/C2A9.png\u0026#39;)\"\u003e\u003cb\u003e©\u003c/b\u003e\u003c/i\u003e v7lthronyx\u003cbr/\u003e\u003cbr/\u003e\u003ci class=\"emoji\" style=\"background-image:url(\u0026#39;//telegram.org/img/emoji/40/F09F9497.png\u0026#39;)\"\u003e\u003cb\u003e🔗\u003c/b\u003e\u003c/i\u003e \u003ca href=\"https://ircf.space/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴡᴇʙꜱɪᴛᴇ\u003c/a\u003e • \u003ca href=\"https://t.me/persianvpnhub\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eᴠᴘɴʜᴜʙ\u003c/a\u003e • \u003ca href=\"https://t.me/PersianGithubMirror\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm(\u0026#39;Open this link?\\n\\n\u0026#39;+this.href);\"\u003eɢɪᴛʜᴜʙᴍɪʀʀᴏʀ\u003c/a\u003e\u003cbr/\u003e\u003ca href=\"https://t.me/ircfspace\" target=\"_blank\"\u003e@ircfspace\u003c/a\u003e",
+      "date": "2027-01-01T18:39:39Z",
+      "edited": false,
+      "edit_date": "0001-01-01T00:00:00Z",
+      "views": 7290,
       "forwards": 0,
       "replies": 0,
       "sender_id": 0,
       "sender_name": "IRCF | اینترنت آزاد برای همه"
     }
   ],
-  "last_updated": 1798803521
+  "last_updated": 1798831686
 }
